@@ -32,7 +32,7 @@ Build Pillow from source so `_imaging.so` links against Homebrew's properly sign
 ## Quick Fix
 
 ```bash
-git clone https://github.com/rogerdubar/pillow-rosetta-fix.git
+git clone https://github.com/rdubar/pillow-rosetta-fix.git
 cd pillow-rosetta-fix
 bash fix-pillow.sh /path/to/your/python
 ```
